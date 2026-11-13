@@ -1,0 +1,28 @@
+{
+  "menu_items": [
+    "Margherita Pizza",
+    "Pepperoni Pizza",
+    "Quattro Stagioni",
+    "Vegetarian Delight",
+    "BBQ Chicken Pizza"
+  ],
+  "customer_name": "QA Test",
+  "long_customer_name_length": 256,
+  "long_customer_name": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+  "unknown_order_id": "INVALID-123",
+  "invalid_username": "invalid-user",
+  "invalid_password": "invalid-password",
+  "demo_username": "user",
+  "demo_password": "pass",
+  "staff_content": [
+    "Secret Recipes",
+    "Staff Discount",
+    "VIP Code",
+    "Delivery Note"
+  ],
+  "viewports": [
+    {"width": 1280, "height": 800},
+    {"width": 768, "height": 1024},
+    {"width": 375, "height": 812}
+  ]
+}

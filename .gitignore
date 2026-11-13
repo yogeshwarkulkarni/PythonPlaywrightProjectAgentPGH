@@ -12,3 +12,8 @@ __pycache__/
 
 # Playwright MCP artifacts
 .playwright-mcp/
+
+# Test run output (regenerated on every run)
+artifacts/
+reports/
+.pytest_cache/

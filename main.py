@@ -4,26 +4,14 @@ import sys
 from pathlib import Path
 
 from agent_framework import AgentResponseUpdate
-from agent_framework.anthropic import AnthropicClient
-from agent_framework.openai import OpenAIChatClient
-from dotenv import load_dotenv
 
 
+from agents.factory import build_client
 from agents.create_test_plan_agent import build_create_detailed_test_plan_agent
 from workflow.sequential_workflow import build_sequential_workflow
 
-load_dotenv()
 
-_key = os.getenv("OPENAI_API_KEY") or os.getenv("ANTHROPIC_API_KEY", "")
-_model = os.getenv("OPENAI_MODEL") or os.getenv("ANTHROPIC_MODEL")
-if not _key or _key.startswith("<") or not _model:
-    sys.exit("Set a real API key and model in .env (OPENAI_API_KEY / OPENAI_MODEL).")
-
-# Pick the provider from the key: Anthropic keys start with "sk-ant-", anything else is OpenAI.
-if _key.startswith("sk-ant-"):
-    client = AnthropicClient(model=_model, api_key=_key)
-else:
-    client = OpenAIChatClient(model=_model, api_key=_key)
+client = build_client()
 
 create_test_plan_agent = build_create_detailed_test_plan_agent(client)
 

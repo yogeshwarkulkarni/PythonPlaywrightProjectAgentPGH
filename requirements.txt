@@ -1,0 +1,5 @@
+agent-framework
+python-dotenv
+pytest
+pytest-playwright
+pytest-html
